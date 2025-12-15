@@ -2,23 +2,23 @@ import { useEffect, useState } from "react";
 
 const slides = [
   {
-    image: "/src/assets/slide1.png",
+    image: "/slide1.png",
     message: "Today isn’t just your birthday… it’s the day the world got brighter 💖",
   },
   {
-    image: "/src/assets/slide2.png",
+    image: "/slide2.png",
     message: "Your smile can turn ordinary moments into magic ✨",
   },
   {
-    image: "/src/assets/slide3.png",
+    image: "/slide3.png",
     message: "You are beauty, kindness, and warmth — all in one 🌸",
   },
   {
-    image: "/src/assets/slide4.png",
+    image: "/slide4.png",
     message: "Every year you grow older… and somehow even more perfect 😌",
   },
   {
-    image: "/src/assets/slide5.png",
+    image: "/slide5.png",
     message: "Happy Birthday to the one who makes my world feel like home ❤️",
   },
 ];
